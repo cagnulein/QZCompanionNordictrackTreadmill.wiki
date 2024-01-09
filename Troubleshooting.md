@@ -7,6 +7,7 @@
 
 # I can't control the speed/inclination/resistance of my treadmill/bike
 
+- Did you enable the Speed/Inclination/Resistance sliders in the ifit app? Nope? Enable them. They are required.
 - When you press the plus button on the inclination tile, do you see a touch input on the bike/treadmill tablet? If so, open a ticket here https://github.com/cagnulein/QZCompanionNordictrackTreadmill/issues/new explaining this and I will help you (we just need to add the coordinates of your bike/treadmill to the companion!)
 - You don't see any reaction? Ok join the beta from the play store page of qz or send me an email to roberto.viola83 at gmail.com to receive the beta for iOS and enable the adb remote setting in the treadmill/bike setting in QZ. Restart QZ and try again. Do you see now a reaction on the treadmill/bike tablet? Is it right? If not create a ticket here https://github.com/cagnulein/QZCompanionNordictrackTreadmill/issues/new explaining this and I will help you (we just need to add the coordinates of your bike/treadmill to the companion!)
 
