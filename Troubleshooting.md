@@ -2,8 +2,10 @@
 
 - Do you see the tiles in QZ? If not check if you set the ip of your bike/treadmill in the settings
 - You see the tiles but they are always 0? So follow these
+- Download any ping app from the store and check that you can ping the treadmill/bike from your phone. if not check your router settings 
 - Set the device in the companion app to C1750 and restart the bike/treadmill. 
 - Not fixed? Ok do a factory reset to your treadmill/bike tablet but then, after the reset, DON'T update the ifit app. Reinstall the companion and give it a try!
+- use this method https://github.com/cagnulein/qdomyos-zwift/issues/1591#issuecomment-1664105559
 
 # I can't control the speed/inclination/resistance of my treadmill/bike
 
